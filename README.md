@@ -1,6 +1,6 @@
 # Hi, I'm Bassam 👋
 
-**Senior Software Engineer & Squad Lead** in Cairo, open to roles in Saudi Arabia, the UAE, Germany and the EU.
+**Senior Software Engineer & Squad Lead** in Cairo. Open to remote, part-time and freelance work, and to relocating anywhere in the world.
 
 I build web and mobile products and lead the teams that ship them. That's 9+ years of it, from delivery systems for Netflix, Disney and Sony to a white-label real-estate platform that serves three developer brands from one codebase. Today I lead a squad at [Minly](https://minlyapp.com/) and use AI agents in everyday delivery.
 
