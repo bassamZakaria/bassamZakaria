@@ -6,7 +6,7 @@ I build web and mobile products and lead the teams that ship them. That's 9+ yea
 
 On the side I build products of my own with AI agents: **Mezan**, an Arabic-first ERP I sold to CYAG; **Flow**, a configurable SDLC tool I built alone that became the base of Minly's SDLC platform, replacing Jira and ClickUp; and **Masareef**, an offline expense tracker for Egypt that turns bank SMS alerts into a ledger with budgets and insights.
 
-**Portfolio:** [bassamzakaria.github.io](https://bassamzakaria.github.io) ([engineer view](https://bassamzakaria.github.io/?view=engineer)) · **LinkedIn:** [bassam-zakaria](https://www.linkedin.com/in/bassam-zakaria/) · **Email:** [bassam.s.zakaria@gmail.com](mailto:bassam.s.zakaria@gmail.com)
+**Portfolio:** [bassamzakaria.github.io](https://bassamzakaria.github.io) ([engineer view](https://bassamzakaria.github.io/?view=engineer) · [game mode](https://bassamzakaria.github.io/?view=game)) · **LinkedIn:** [bassam-zakaria](https://www.linkedin.com/in/bassam-zakaria/) · **Email:** [bassam.s.zakaria@gmail.com](mailto:bassam.s.zakaria@gmail.com)
 
 ### Stack
 
@@ -16,6 +16,7 @@ React · React Native · native iOS & Android (Java, Kotlin) · Next.js · TypeS
 
 | Project | What it is |
 | --- | --- |
+| [Portfolio: game mode](https://bassamzakaria.github.io/?view=game) | My career as a playable quest: a world map, quests that earn XP, 9 achievements to unlock, a skill tree and a final boss. Also in [recruiter](https://bassamzakaria.github.io) and [engineer](https://bassamzakaria.github.io/?view=engineer) views. ([code](https://github.com/bassamZakaria/bassamZakaria.github.io)) |
 | [Mezan ERP](https://github.com/bassamZakaria/mezan-erp) | Arabic-first accounting/ERP: one TypeScript codebase for the web and an offline desktop app. Sold to CYAG. |
 | [Flow](https://github.com/bassamZakaria/flow) | Configurable SDLC tool where each team defines its own lifecycle, with an MCP server for AI agents. Built solo; became the base of Minly's SDLC platform, replacing Jira and ClickUp. |
 | [Masareef](https://github.com/bassamZakaria/masareef) | Expense tracker for Egypt: reads bank SMS (HSBC, NBE; Arabic and English) into a ledger with budgets and insights. Fully offline. Expo + React Native, a Kotlin SMS module and a Swift Shortcuts action. |
