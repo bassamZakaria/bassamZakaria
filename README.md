@@ -4,11 +4,11 @@
 
 I build web and mobile products and lead the teams that ship them. That's 9+ years of it, from delivery systems for Netflix, Disney and Sony to a white-label real-estate platform that serves three developer brands from one codebase. Today I lead a squad at [Minly](https://minlyapp.com/) and use AI agents in everyday delivery.
 
-**Portfolio:** [bassamzakaria.github.io](https://bassamzakaria.github.io) · **LinkedIn:** [bassam-zakaria](https://www.linkedin.com/in/bassam-zakaria/) · **Email:** [bassam.s.zakaria@gmail.com](mailto:bassam.s.zakaria@gmail.com)
+**Portfolio:** [bassamzakaria.github.io](https://bassamzakaria.github.io) ([engineer view](https://bassamzakaria.github.io/?view=engineer)) · **LinkedIn:** [bassam-zakaria](https://www.linkedin.com/in/bassam-zakaria/) · **Email:** [bassam.s.zakaria@gmail.com](mailto:bassam.s.zakaria@gmail.com)
 
 ### Stack
 
-React · React Native · Next.js · TypeScript · Node.js · NestJS · Spring Boot · PostgreSQL · AWS · Terraform · Claude Code · MCP
+React · React Native · native iOS & Android (Java, Kotlin) · Next.js · TypeScript · Node.js · NestJS · Spring Boot · PostgreSQL · AWS · Terraform · Claude Code · MCP
 
 ### Featured
 
@@ -18,4 +18,4 @@ React · React Native · Next.js · TypeScript · Node.js · NestJS · Spring Bo
 | [Wayfin](https://github.com/bassamZakaria/wayfin) | Bilingual Arabic/English hotel booking demo: Next.js + React Native in a Turborepo. |
 | [Zero Presence](https://github.com/bassamZakaria/zero-presence) | Chrome extension that removes your likes, reposts and comments on Instagram, TikTok, Facebook and X. |
 | [nestjs-nextjs-auth](https://github.com/bassamZakaria/nestjs-nextjs-auth) | Sign-up/sign-in module: NestJS, MongoDB, Next.js. |
-| [cyag-devops](https://github.com/bassamZakaria/cyag-devops) | Terraform and deploy workflows for CYAG's apps. |
+| CYAG infrastructure (private) | Terraform and deploy workflows for CYAG's apps. |
