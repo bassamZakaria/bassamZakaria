@@ -4,6 +4,8 @@
 
 I build web and mobile products and lead the teams that ship them. That's 9+ years of it, from delivery systems for Netflix, Disney and Sony to a white-label real-estate platform that serves three developer brands from one codebase. Today I lead a squad at [Minly](https://minlyapp.com/) and use AI agents in everyday delivery.
 
+On the side I build products of my own with AI agents: **Mezan**, an Arabic-first ERP I sold to CYAG; **Flow**, a configurable SDLC tool I built alone that became the base of Minly's SDLC platform, replacing Jira and ClickUp; and **Masareef**, an offline expense tracker for Egypt that turns bank SMS alerts into a ledger with budgets and insights.
+
 **Portfolio:** [bassamzakaria.github.io](https://bassamzakaria.github.io) ([engineer view](https://bassamzakaria.github.io/?view=engineer)) · **LinkedIn:** [bassam-zakaria](https://www.linkedin.com/in/bassam-zakaria/) · **Email:** [bassam.s.zakaria@gmail.com](mailto:bassam.s.zakaria@gmail.com)
 
 ### Stack
@@ -15,6 +17,8 @@ React · React Native · native iOS & Android (Java, Kotlin) · Next.js · TypeS
 | Project | What it is |
 | --- | --- |
 | [Mezan ERP](https://github.com/bassamZakaria/mezan-erp) | Arabic-first accounting/ERP: one TypeScript codebase for the web and an offline desktop app. Sold to CYAG. |
+| Flow (private) | Configurable SDLC tool where each team defines its own lifecycle, with an MCP server for AI agents. Built solo; became the base of Minly's SDLC platform, replacing Jira and ClickUp. |
+| Masareef (private) | Expense tracker for Egypt: reads bank SMS (HSBC, NBE; Arabic and English) into a ledger with budgets and insights. Fully offline. Expo + React Native, a Kotlin SMS module and a Swift Shortcuts action. |
 | [Wayfin](https://github.com/bassamZakaria/wayfin) | Bilingual Arabic/English hotel booking demo: Next.js + React Native in a Turborepo. |
 | [Zero Presence](https://github.com/bassamZakaria/zero-presence) | Chrome extension that removes your likes, reposts and comments on Instagram, TikTok, Facebook and X. |
 | [nestjs-nextjs-auth](https://github.com/bassamZakaria/nestjs-nextjs-auth) | Sign-up/sign-in module: NestJS, MongoDB, Next.js. |
