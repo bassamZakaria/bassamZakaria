@@ -17,9 +17,9 @@ React · React Native · native iOS & Android (Java, Kotlin) · Next.js · TypeS
 | Project | What it is |
 | --- | --- |
 | [Mezan ERP](https://github.com/bassamZakaria/mezan-erp) | Arabic-first accounting/ERP: one TypeScript codebase for the web and an offline desktop app. Sold to CYAG. |
-| Flow (private) | Configurable SDLC tool where each team defines its own lifecycle, with an MCP server for AI agents. Built solo; became the base of Minly's SDLC platform, replacing Jira and ClickUp. |
+| [Flow](https://github.com/bassamZakaria/flow) | Configurable SDLC tool where each team defines its own lifecycle, with an MCP server for AI agents. Built solo; became the base of Minly's SDLC platform, replacing Jira and ClickUp. |
 | [Masareef](https://github.com/bassamZakaria/masareef) | Expense tracker for Egypt: reads bank SMS (HSBC, NBE; Arabic and English) into a ledger with budgets and insights. Fully offline. Expo + React Native, a Kotlin SMS module and a Swift Shortcuts action. |
 | [Wayfin](https://github.com/bassamZakaria/wayfin) | Bilingual Arabic/English hotel booking demo: Next.js + React Native in a Turborepo. |
 | [Zero Presence](https://github.com/bassamZakaria/zero-presence) | Chrome extension that removes your likes, reposts and comments on Instagram, TikTok, Facebook and X. |
 | [nestjs-nextjs-auth](https://github.com/bassamZakaria/nestjs-nextjs-auth) | Sign-up/sign-in module: NestJS, MongoDB, Next.js. |
-| CYAG infrastructure (private) | Terraform and deploy workflows for CYAG's apps. |
+| [cyag-devops](https://github.com/bassamZakaria/cyag-devops) | Terraform and deploy workflows for CYAG's apps. |
