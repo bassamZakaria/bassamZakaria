@@ -10,6 +10,8 @@ On the side I build products of my own with AI agents: **Mezan**, an Arabic-firs
 
 **Hire me for:** [React & Next.js](https://bassamzakaria.github.io/react-nextjs-developer/?utm_source=github&utm_medium=profile) · [Node.js & NestJS](https://bassamzakaria.github.io/nodejs-nestjs-developer/?utm_source=github&utm_medium=profile) · [React Native & mobile](https://bassamzakaria.github.io/react-native-mobile-developer/?utm_source=github&utm_medium=profile) · [Media software](https://bassamzakaria.github.io/media-entertainment-software-engineer/?utm_source=github&utm_medium=profile) · [ERP & business software](https://bassamzakaria.github.io/erp-business-software-developer/?utm_source=github&utm_medium=profile) · [Real-estate software](https://bassamzakaria.github.io/real-estate-software-engineer/?utm_source=github&utm_medium=profile)
 
+**I measure what I ship, this portfolio included:** [how its analytics works](https://github.com/bassamZakaria/bassamZakaria.github.io#analytics-how-i-measure-this-site), from where visits come from and which ones turn into real interest to telling people from bots and AI agents, with privacy built in.
+
 ### Stack
 
 React · React Native · native iOS & Android (Java, Kotlin) · Next.js · TypeScript · Node.js · NestJS · Spring Boot · PostgreSQL · AWS · Terraform · Claude Code · MCP
