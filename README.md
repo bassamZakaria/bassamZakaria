@@ -1,12 +1,12 @@
 # Hi, I'm Bassam 👋
 
-**Senior Software Engineer & Squad Lead** in Cairo. Looking for full-time Senior, Staff or Lead roles (including Product Engineer and Forward Deployed Engineer), remote or with relocation anywhere; part-time and freelance work too.
+**Senior Software Engineer & Squad Lead** in Cairo. Open to full-time Senior, Staff or Lead roles (including Product Engineer and Forward Deployed Engineer): on-site or hybrid in Cairo or Alexandria, remote, or with relocation. Part-time and freelance work too.
 
 I build web and mobile products and lead the teams that ship them. That's 9+ years of it, from delivery systems for Netflix, Disney and Sony to a white-label real-estate platform that serves three developer brands from one codebase. Today I lead a squad at [Minly](https://minlyapp.com/) and use AI agents in everyday delivery.
 
 On the side I build products of my own with AI agents: **Mezan**, an Arabic-first ERP I sold to CYAG; **Flow**, a configurable SDLC tool I built alone that became the base of Minly's SDLC platform, replacing Jira and ClickUp; and **Masareef**, an offline expense tracker for Egypt that turns bank SMS alerts into a ledger with budgets and insights.
 
-**Portfolio:** [bassamzakaria.github.io](https://bassamzakaria.github.io), in three views: [recruiter](https://bassamzakaria.github.io) · [engineer](https://bassamzakaria.github.io/?view=engineer) · [game](https://bassamzakaria.github.io/?view=game) · **LinkedIn:** [bassam-zakaria](https://www.linkedin.com/in/bassam-zakaria/) · **Email:** [bassam.s.zakaria@gmail.com](mailto:bassam.s.zakaria@gmail.com)
+**Portfolio:** [bassamzakaria.github.io](https://bassamzakaria.github.io), in three views: [recruiter](https://bassamzakaria.github.io) · [engineer](https://bassamzakaria.github.io/?view=engineer) · [game](https://bassamzakaria.github.io/?view=game) · **LinkedIn:** [bassam-zakaria](https://www.linkedin.com/in/bassam-zakaria/) · **Email:** [bassam.s.zakaria@gmail.com](mailto:bassam.s.zakaria@gmail.com) · **📅 [Book a call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ0KbgCmhS23nVbWoXCxjUWutqM0_YLkzr9qhXyjVs4w3CFemJfVA07TCEot_Qf8X48JgtIyS05R)**
 
 **Hire me for:** [React & Next.js](https://bassamzakaria.github.io/react-nextjs-developer/) · [Node.js & NestJS](https://bassamzakaria.github.io/nodejs-nestjs-developer/) · [React Native & mobile](https://bassamzakaria.github.io/react-native-mobile-developer/) · [Media software](https://bassamzakaria.github.io/media-entertainment-software-engineer/) · [ERP & business software](https://bassamzakaria.github.io/erp-business-software-developer/) · [Real-estate software](https://bassamzakaria.github.io/real-estate-software-engineer/)
 
