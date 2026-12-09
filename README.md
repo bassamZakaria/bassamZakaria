@@ -27,6 +27,4 @@ React · React Native · native iOS & Android (Java, Kotlin) · Next.js · TypeS
 | [UnitFinder](https://github.com/bassamZakaria/unitfinder) | Real-estate unit search: Python (FastAPI) API + React/TypeScript web app in one monorepo, with an OpenAPI-generated typed client, Arabic/RTL UI, tests and CI. |
 | [Agent Skills](https://github.com/bassamZakaria/agent-skills) | Claude Code skills I use daily (duplicate-component review, Figma-to-React with browser checks, UI PR review, a 33-agent stakeholder review, live-site feature audit, PR writing), plus a 37-persona ERP review pack for any market. |
 | [Wayfin](https://github.com/bassamZakaria/wayfin) | Bilingual Arabic/English hotel booking demo: Next.js + React Native in a Turborepo. |
-| [Zero Presence](https://github.com/bassamZakaria/zero-presence) | Chrome extension that removes your likes, reposts and comments on Instagram, TikTok, Facebook and X. |
 | [nestjs-nextjs-auth](https://github.com/bassamZakaria/nestjs-nextjs-auth) | Sign-up/sign-in module: NestJS, MongoDB, Next.js. |
-| [cyag-devops](https://github.com/bassamZakaria/cyag-devops) | Terraform and deploy workflows for CYAG's apps. |
