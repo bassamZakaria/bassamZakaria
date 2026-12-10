@@ -22,7 +22,7 @@ Open to Senior, Staff or Lead roles: on-site or hybrid in Cairo or Alexandria, r
 <summary>More projects, full stack and roles</summary>
 
 **More projects**
-- [Portfolio game mode](https://bassamzakaria.github.io/?view=game&utm_source=github&utm_medium=profile): my career as a playable quest (in progress). ([code](https://github.com/bassamZakaria/bassamZakaria.github.io), [how I measure it](https://github.com/bassamZakaria/bassamZakaria.github.io#analytics-how-i-measure-this-site))
+- [Portfolio game mode](https://bassamzakaria.github.io/?view=game&utm_source=github&utm_medium=profile): my career as a playable quest (in progress). There's also an [engineer view](https://bassamzakaria.github.io/?view=engineer&utm_source=github&utm_medium=profile). ([code](https://github.com/bassamZakaria/bassamZakaria.github.io), [how I measure it](https://github.com/bassamZakaria/bassamZakaria.github.io#analytics-how-i-measure-this-site))
 - [Wayfin](https://github.com/bassamZakaria/wayfin): bilingual hotel booking demo, Next.js + React Native.
 - [nestjs-nextjs-auth](https://github.com/bassamZakaria/nestjs-nextjs-auth): sign-up/sign-in module, NestJS + Next.js.
 
