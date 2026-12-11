@@ -6,7 +6,7 @@ Open to Senior, Staff or Lead roles: on-site or hybrid in Cairo or Alexandria, r
 
 [Portfolio](https://bassamzakaria.github.io/?utm_source=github&utm_medium=profile) · [LinkedIn](https://www.linkedin.com/in/bassam-zakaria/) · [Email](mailto:bassam.s.zakaria@gmail.com) · [Book a call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ0KbgCmhS23nVbWoXCxjUWutqM0_YLkzr9qhXyjVs4w3CFemJfVA07TCEot_Qf8X48JgtIyS05R)
 
-**Stack:** React · React Native · Next.js · TypeScript · Node.js · NestJS · PostgreSQL · AWS
+**Stack:** TypeScript · JavaScript · React · React Native · Next.js · Node.js · NestJS · PostgreSQL · AWS · Java · Python
 
 ### Featured
 
@@ -26,7 +26,7 @@ Open to Senior, Staff or Lead roles: on-site or hybrid in Cairo or Alexandria, r
 - [Wayfin](https://github.com/bassamZakaria/wayfin): bilingual hotel booking demo, Next.js + React Native.
 - [nestjs-nextjs-auth](https://github.com/bassamZakaria/nestjs-nextjs-auth): sign-up/sign-in module, NestJS + Next.js.
 
-**More tools:** native iOS & Android (Java, Kotlin) · Python (FastAPI) · Spring Boot · Terraform · Claude Code · MCP
+**More tools:** native iOS & Android (Java, Kotlin) · FastAPI · Spring Boot · Terraform · Claude Code · MCP
 
 **Roles:** full-time Senior, Staff, Lead, Product Engineer or Forward Deployed Engineer; part-time and freelance too. Hire me for [React & Next.js](https://bassamzakaria.github.io/react-nextjs-developer/?utm_source=github&utm_medium=profile) · [Node.js & NestJS](https://bassamzakaria.github.io/nodejs-nestjs-developer/?utm_source=github&utm_medium=profile) · [React Native & mobile](https://bassamzakaria.github.io/react-native-mobile-developer/?utm_source=github&utm_medium=profile) · [Media software](https://bassamzakaria.github.io/media-entertainment-software-engineer/?utm_source=github&utm_medium=profile) · [ERP & business software](https://bassamzakaria.github.io/erp-business-software-developer/?utm_source=github&utm_medium=profile) · [Real-estate software](https://bassamzakaria.github.io/real-estate-software-engineer/?utm_source=github&utm_medium=profile)
 
