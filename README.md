@@ -14,10 +14,10 @@ Open to Senior, Staff, Lead, Product Engineer or Forward Deployed Engineer roles
 
 | | What I did |
 | --- | --- |
-| [**Minly Live**](https://bassamzakaria.github.io/?utm_source=github&utm_medium=profile#p-live) | MENA's first interactive online concert platform. Delivered the web front-end that ~60,000 fans watched live, set up the broadcast in Saudi cinemas, and revamped how admins run events in the back office. |
-| [**White-label real-estate platform**](https://bassamzakaria.github.io/?utm_source=github&utm_medium=profile#p-olympus) | One codebase for three property developers in Egypt and Saudi Arabia (Next.js, NestJS, Nx, Salesforce). I lead the squad, own the website and work directly with each client. |
+| [**Minly Live**](https://bassamzakaria.github.io/?utm_source=github&utm_medium=profile#p-live) | MENA's first interactive online concert platform, ~60,000 fans live. I was part of the team: built its real-time player, set up the broadcast in Saudi cinemas, and revamped how admins run events in the back office. |
+| [**White-label real-estate platform**](https://bassamzakaria.github.io/?utm_source=github&utm_medium=profile#p-olympus) | One codebase for three property developers in Egypt and Saudi Arabia (Next.js, NestJS, Nx, Salesforce). I set up the platform, lead the squad, own the website and work directly with each client. |
 | [**Media systems at Pixelogic**](https://bassamzakaria.github.io/?utm_source=github&utm_medium=profile#co-pixelogic) | Built the systems behind localization and delivery work for Netflix, Disney, Sony Pictures, Amazon and Apple, plus digital cinema and Blu-ray tools. |
-| [**Flow**](https://github.com/bassamZakaria/flow) | Configurable SDLC tool with an MCP server for AI agents. Built solo; became the base of Minly's SDLC platform, replacing Jira and ClickUp. |
+| [**Flow**](https://github.com/bassamZakaria/flow) | Configurable SDLC tool with an MCP server for AI agents. Built solo; its features were merged into Minly's SDLC platform. |
 
 ### Open source
 
