@@ -1,8 +1,8 @@
 # Hi, I'm Bassam 👋
 
-**Senior Software Engineer · Squad Lead · Product Engineer**, Cairo. Squad lead at [Minly](https://minlyapp.com/).
+**Senior Software Engineer · Squad Lead · Full-Stack Engineer · Product Engineer**, Cairo. Squad lead at [Minly](https://minlyapp.com/).
 
-9+ years building full-stack products end to end: web, back-end, mobile and cloud. I work directly with clients to find the problem behind each request, shape the fix and ship it.
+9+ years building products end to end: web, back-end, mobile and cloud. I work directly with clients to find the problem behind each request, shape the fix and ship it.
 
 Open to Senior, Staff, Lead, Product Engineer or Forward Deployed Engineer roles: remote, on-site or hybrid in Egypt, or with relocation.
 
