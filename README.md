@@ -6,7 +6,7 @@
 
 Open to Senior, Staff, Lead, Product Engineer or Forward Deployed Engineer roles: remote, on-site or hybrid in Egypt, or with relocation.
 
-[Portfolio](https://bassamzakaria.github.io/?utm_source=github&utm_medium=profile) · [LinkedIn](https://www.linkedin.com/in/bassam-zakaria/) · [Email](mailto:bassam.s.zakaria@gmail.com) · [CV](https://bassamzakaria.github.io/cv/Bassam_Zakaria.pdf)
+[Portfolio](https://bassamzakaria.vercel.app/?utm_source=github&utm_medium=profile) · [LinkedIn](https://www.linkedin.com/in/bassam-zakaria/) · [Email](mailto:bassam.s.zakaria@gmail.com) · [CV](https://bassamzakaria.vercel.app/cv/Bassam_Zakaria.pdf)
 
 **Stack:** TypeScript · React · Next.js · React Native · Node.js · NestJS · PostgreSQL · AWS · Java · Python
 
@@ -14,9 +14,9 @@ Open to Senior, Staff, Lead, Product Engineer or Forward Deployed Engineer roles
 
 | | What I did |
 | --- | --- |
-| [**Minly Live**](https://bassamzakaria.github.io/?utm_source=github&utm_medium=profile#p-live) | MENA's first interactive online concert platform, 80,000+ viewers in one concert, 60,000+ concurrent. I was part of the team: built its real-time player and chat moderation console, set up the broadcast in Saudi cinemas, and revamped how admins run events in the back office. |
-| [**White-label real-estate platform and community app**](https://bassamzakaria.github.io/?utm_source=github&utm_medium=profile#p-olympus) | One codebase for three property developers in Egypt and Saudi Arabia (Next.js, NestJS, Nx, Salesforce). I set up the platform, lead the squad, own the website and the targeted notifications, and work directly with each client. |
-| [**Media systems at Pixelogic**](https://bassamzakaria.github.io/?utm_source=github&utm_medium=profile#co-pixelogic) | Built the systems behind localization and delivery work for Netflix, Disney, Sony Pictures, Amazon and Apple, plus digital cinema and Blu-ray tools. |
+| [**Minly Live**](https://bassamzakaria.vercel.app/?utm_source=github&utm_medium=profile#p-live) | MENA's first interactive online concert platform, 80,000+ viewers in one concert, 60,000+ concurrent. I was part of the team: built its real-time player and chat moderation console, set up the broadcast in Saudi cinemas, and revamped how admins run events in the back office. |
+| [**White-label real-estate platform and community app**](https://bassamzakaria.vercel.app/?utm_source=github&utm_medium=profile#p-olympus) | One codebase for three property developers in Egypt and Saudi Arabia (Next.js, NestJS, Nx, Salesforce). I set up the platform, lead the squad, own the website and the targeted notifications, and work directly with each client. |
+| [**Media systems at Pixelogic**](https://bassamzakaria.vercel.app/?utm_source=github&utm_medium=profile#co-pixelogic) | Built the systems behind localization and delivery work for Netflix, Disney, Sony Pictures, Amazon and Apple, plus digital cinema and Blu-ray tools. |
 | [**Flow**](https://github.com/bassamZakaria/flow) | Configurable SDLC tool with an MCP server for AI agents. Built solo; its features were merged into Minly's SDLC platform. |
 
 ### Open source
